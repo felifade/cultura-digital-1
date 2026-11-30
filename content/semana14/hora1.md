@@ -8,10 +8,10 @@ Abre tu documento **«Portafolio Digital - Tercer Parcial»** en Google Docs, ag
 
 > 📐 **Regla de Formato:** Título: **Tamaño 20 • Negrita • Centrado** | Texto: **Tamaño 14 • Justificado** | 5 Palabras Clave: **<u>Negrita + Subrayado</u> + Emoji enfrente**
 
-> ### Respetar el Trabajo y las Fotos de los Demás
-> *"Cuando bajamos cualquier **<u>imagen</u>** 🖼️ de internet para ponerla en una exposición o en redes, muchas veces olvidamos que alguien más invirtió tiempo y **<u>esfuerzo</u>** 💪 en crearla. Usar fotografías, dibujos o música sin pedir **<u>permiso</u>** 🙋 ni escribir el nombre de su **<u>autor</u>** ✍️ puede meternos en problemas escolares o quitarle crédito a quien sí trabajó. Lo más seguro y justo en la vida diaria es tomar tus propias fotos con el celular o buscar recursos libres dentro de la herramienta que estés usando, cuidando también el **<u>respeto</u>** 🤝 si aparecen otras personas en la toma."*
+> ### Cuidar lo que Compartes en Internet y en Clase
+> *"Todos los días descargamos una **<u>imagen</u>** 🖼️ de Google o de redes sociales para una tarea, un meme o una historia, sin pensar quién la creó. Tomar fotos con marca de agua o sin dar **<u>crédito</u>** ✍️ al autor es injusto para quien trabajó en ella y puede hacer que te bajen una publicación. Por eso, lo mejor es usar **<u>fotos</u>** 📸 tomadas con tu propio celular o imágenes libres de uso, anotando siempre de dónde salieron."*
 >
-> *"En la escuela y en cualquier proyecto con tu familia o amigos, dar crédito a quien tomó una foto o hizo un dibujo habla muy bien de ti. Además, pedir autorización antes de subir el rostro de un compañero o un menor evita chismes, bloqueos en redes sociales y malos ratos innecesarios."*
+> *"También en la vida diaria, antes de subir un video, un sticker o el rostro de un amigo a WhatsApp o TikTok, debes pedir **<u>permiso</u>** 🙋. Cuidar la **<u>privacidad</u>** 🔒 de tus compañeros y de tu familia evita chismes, burlas y problemas reales dentro y fuera de la escuela."*
 
 > 🎵 **Reto de Lectura de Comprensión:** Mientras suena una **canción instrumental de fondo (3 a 4 min)**, lee ambos párrafos en silencio, aplica el formato `20/14` y coloca tus 5 emojis.
 
