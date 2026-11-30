@@ -12,6 +12,10 @@
   - Los contenidos editables viven en `content/semanaXX/` (`meta.json`, `hora1.md`, `hora2.md`, `hora3.md`, `productos.md`).
   - Al terminar cualquier cambio en `.md` o `meta.json`, **siempre ejecutar `python3 build.py`** para empaquetar todo en `js/data.js` y actualizar el cache-buster (`?v=...`) en `index.html`.
   - ⚠️ **GitHub Pages sirve desde la rama `gh-pages`:** Siempre publicar en ambas ramas con `git push origin main main:gh-pages`.
+- **Sincronización Oficial de Contexto (Nube + Local):**
+  - **GitHub:** `felifade/cultura-digital-1` (`BITACORA_CURSO.md` + `content/`).
+  - **Copia Espejo en Google Drive:** `02_CEB_5_4/Trabajo/1_Cultura_Digital/` (`MEMORIA_CULTURA_DIGITAL.md`) y `_handoffs/01_Cultura_Digital.md` *(aislado estrictamente de CONALEP / `01_Semestre_Actual (1.26.27)`)*.
+  - **Local:** `~/.gemini/MEMORIA_CULTURA_DIGITAL.md` y este repositorio.
 
 ---
 
@@ -52,7 +56,9 @@ Para grupos masivos de 40+ alumnos donde hablar, dictar y explicar continuamente
 | **S09** | `Semana 09 📊` | Métricas de Velocidad (Typing.com) y Estadísticas | ✅ `true` | 5 rondas en Typing.com, tabla 2×3 en Docs y `=MAX()`, `=MIN()`, `=PROMEDIO()`. |
 | **S10** | *(Repaso / Examen)* | Nivelación (50%), Torneo Kahoot y Examen 2º Parcial | ✅ `true` | H1: Regularización (50%) • H2: Kahoot (20 reactivos) • H3: Examen P2 (grupos regulares). |
 | **S11** | `Semana 11 ✉️` | Higiene Digital en Gmail, Netiqueta en Parejas y Calendar/Tasks (Arranque 3er Parcial) | ✅ `true` | H1: Borrado masivo Classroom + Filtro `Classroom CEB` + Tabla 2×2.<br>H2: Correo formal en parejas (saludo 3er Parcial) + Respuesta ↩️ + Tabla 2×2.<br>H3: Calendar (16 y 19 Nov) + Tasks + Tabla 2×2 + Examen P2 para grupos de lunes. |
-| **S12** | `Semana 12 🎬` | 3er Parcial · Preproducción Audiovisual con Smartphone y Guion PEC (Aislamiento por Turno) | ✅ `true` | H1: 4 Mandamientos y 5 Planos maestos.<br>H2: Selector de Turno + Narrativa PEC (Matutino: Mercado Artesanal 09-Dic / Vespertino: Altar de Muertos) + Pista MP3 Drive.<br>H3: Storyboard 10 tomas en Docs (5×11). |
+| **S12** | `Semana 12 📅` | 3er Parcial · Horario Escolar en Google Calendar y Google Tasks | ✅ `true` | H1–H3: Horario en Calendar, colores, alertas de 10 min y Google Tasks. |
+| **S13** | `Semana 13 🎨` | Presentaciones de Google (Slides `16:9`): Temas y Plan PEC (Láminas 1–6) | ✅ `true` | H1: Portada, 6 Puntos PEC por turno y 4 Mandamientos.<br>H2: 5 Planos Maestros + Plan Equipo TM (*Manos que tejen PAZ*, sin cartel) / Escaleta TV.<br>H3: Tercios `3×3` sin zoom, Galería (Lám. 6), Transiciones y PNG/enlace en Docs. |
+| **S14** | `Semana 14 🏁` | Uso Ético de Imágenes, Diapositiva 7 (Cartel TM / Compromiso TV) y Cierre P3 | ✅ `true` | **Activa (30 Nov – 04 Dic).** H1: 3 Reglas de Oro y revisión Lám. 1–6.<br>H2: Diapositiva 7 (☀️ Cartel `16:9` con foto `3×3` / 🌙 Tabla `2×4` Compromiso PEC) + ensayo 2 min.<br>H3: Cierre 4 pestañas (`S11–S14`), PNG Lám. 7 y Guía de Repaso (40 reactivos, Examen 9–15 Dic). |
 
 ---
 
