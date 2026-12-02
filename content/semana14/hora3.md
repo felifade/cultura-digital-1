@@ -1,4 +1,4 @@
-# Hora 3: Cierre de Portafolio (3er Parcial) y Guía de Repaso
+# Hora 3: Portafolio Completo y Repaso del Tercer Parcial
 
 <section class="momento momento-inicio">
 <h2>Inicio: Tercer Dictado en Google Docs (10 min)</h2>

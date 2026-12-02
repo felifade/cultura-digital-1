@@ -1,4 +1,4 @@
-# Hora 2: Diapositiva 7 (Cartel PEC TM / Compromiso Final TV) y Ensayo
+# Hora 2: Diapositiva 7 del Proyecto PEC y Práctica Oral
 
 <section class="momento momento-inicio">
 <h2>Inicio: Segundo Dictado en Google Docs (10 min)</h2>

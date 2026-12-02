@@ -1,4 +1,4 @@
-# Hora 1: Uso Ético de Imágenes y Cierre de Láminas 1–6
+# Hora 1: Respeto en tus Fotos y Puesta a Punto de Láminas 1–6
 
 <section class="momento momento-inicio">
 <h2>Inicio: Primer Dictado en Google Docs (10 min)</h2>
