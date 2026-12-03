@@ -6,14 +6,39 @@
 
 Finaliza la pestaña **`Semana 14 🏁`** de tu documento en Google Docs, debajo del Dictado 2.
 
+<!-- SELECTOR DE TURNO INTERACTIVO PARA DICTADO 3 -->
+<div class="turno-selector-bar">
+<span style="font-size:0.85rem; font-weight:700; color:var(--text-secondary); margin-right:4px;">🎯 Elige tu Turno:</span>
+<button type="button" class="turno-pill-btn btn-matutino active" data-turno="matutino" onclick="window.switchTurno('matutino')">☀️ Matutino (G101–G106)</button>
+<button type="button" class="turno-pill-btn btn-vespertino" data-turno="vespertino" onclick="window.switchTurno('vespertino')">🌙 Vespertino (G107–G111)</button>
+<button type="button" class="turno-pill-btn btn-ambos" data-turno="ambos" onclick="window.switchTurno('ambos')">👁️ Ver Ambos</button>
+</div>
+
 > 📐 **Regla de Formato:** Título: **Tamaño 20 • Negrita • Centrado** | Texto: **Tamaño 14 • Justificado** | 5 Palabras Clave: **<u>Negrita + Subrayado</u> + Emoji enfrente**
 
-> ### Revisar tus Trabajos a Tiempo Antes de Presentar un Examen
-> *"Cerrar un **<u>parcial</u>** 🏁 revisando con calma cada archivo guardado en la nube te evita sorpresas y carreras el último día de clases. Tener tus apuntes, capturas y presentaciones ordenados por **<u>semana</u>** 📁 en un solo documento funciona como una **<u>guía</u>** 📖 personal para repasar en pocos minutos lo que aprendiste en el laboratorio. Cuando verificas desde la **<u>pantalla</u>** 🖥️ que tus enlaces abren bien y que no dejaste nada incompleto, estudias con mayor seguridad y menos **<u>estrés</u>** 😌 antes de tu examen."*
->
-> *"Ordenar tus carpetas digitales en el bachillerato es un hábito que te acompañará siempre, porque te enseña a responder con pruebas reales de tu trabajo. Dedicar unos minutos hoy a pulir tu portafolio convierte todo lo que practicaste durante el mes en una calificación justa y sin contratiempos."*
+<div class="seccion-matutino">
+<div class="turno-banner-matutino" style="margin-bottom:10px;">
+<strong>☀️ DICTADO 3 (Matutino · G101–G106): Cierre de Portafolio y Preparación de Examen</strong>
+</div>
+<blockquote>
+<h3>Revisar tus Trabajos a Tiempo Antes de Presentar un Examen</h3>
+<p><em>"Cerrar un <strong><u>parcial</u></strong> 🏁 revisando con calma cada archivo guardado en la nube te evita sorpresas y carreras el último día de clases. Tener tus apuntes, capturas y presentaciones ordenados por <strong><u>semana</u></strong> 📁 en un solo documento funciona como una <strong><u>guía</u></strong> 📖 personal para repasar en pocos minutos lo que aprendiste en el laboratorio. Cuando verificas desde la <strong><u>pantalla</u></strong> 🖥️ que tus enlaces abren bien y que no dejaste nada incompleto, estudias con mayor seguridad y menos <strong><u>estrés</u></strong> 😌 antes de tu examen."</em></p>
+<p><em>"Ordenar tus carpetas digitales en el bachillerato es un hábito que te acompañará siempre, porque te enseña a responder con pruebas reales de tu trabajo. Dedicar unos minutos hoy a pulir tu portafolio convierte todo lo que practicaste durante el mes en una calificación justa y sin contratiempos."</em></p>
+</blockquote>
+</div>
 
-> 🎵 **Reto de Lectura de Comprensión:** En lo que suena la **canción instrumental de fondo (3 a 4 min)**, completa el tercer dictado, justifica el texto y resalta tus últimas 5 palabras clave con emojis.
+<div class="seccion-vespertino">
+<div class="turno-banner-vespertino" style="margin-bottom:10px;">
+<strong>🌙 DICTADO 3 (Vespertino · G107–G111): Edición de Video del Cortometraje PEC</strong>
+</div>
+<blockquote>
+<h3>Ordenar tus Tomas para Contar una Buena Historia</h3>
+<p><em>"Grabar buenos videos con el celular es solo la mitad del trabajo; la magia empieza en la <strong><u>edición</u></strong> 🎬, cuando eliges los mejores momentos y borras los errores, silencios o movimientos bruscos. Al acomodar cada <strong><u>clip</u></strong> 🎞️ en orden, logras que quien vea tu proyecto entienda el mensaje rápido, sin aburrirse ni perder el hilo de lo que quieres mostrar."</em></p>
+<p><em>"Un buen video escolar también cuida mucho el <strong><u>audio</u></strong> 🔊: la música de fondo debe acompañar con volumen suave para que la voz se escuche clara en todo momento. Agregar <strong><u>texto</u></strong> 💬 corto en pantalla para presentar el tema y cerrar con los <strong><u>créditos</u></strong> 👏 de tu equipo le da un acabado limpio, formal y listo para compartirse con orgullo."</em></p>
+</blockquote>
+</div>
+
+> 🎵 **Reto de Lectura de Comprensión:** En lo que suena la **canción instrumental de fondo (3 a 4 min)**, completa el tercer dictado de tu turno, justifica el texto y resalta tus últimas 5 palabras clave con emojis.
 
 ---
 
