@@ -94,23 +94,34 @@ Diseña tu invitación horizontal <code>16:9</code> para presentar el cortometra
 <div class="task-card accent-purple" style="margin-bottom:16px;">
 <div class="task-card-header">
 <span class="step-badge">2</span>
-<span>🖼️ Ejemplo Guía de Semana 14 (Tómalo como Referencia Visual)</span>
+<span>🖼️ Ejemplo Guía por Turno (Tómalo como Referencia Visual)</span>
 </div>
 <div class="task-card-body">
+<div class="seccion-matutino">
 <div style="display:flex; flex-wrap:wrap; gap:18px; align-items:center; margin-bottom:12px;">
 <div style="flex:0 0 185px; margin:0 auto;">
 <img src="./assets/semana14/Flyer_Tianguis_Manos_que_tejen_PAZ.png" alt="Cartel Modelo Tianguis Manos que tejen PAZ" style="width:185px; height:auto; margin:0 auto; border-radius:8px; border:1px solid #cbd5e1; box-shadow:0 2px 6px rgba(0,0,0,0.08);">
 </div>
 <div style="flex:1 1 260px;">
-<p style="margin-top:0; font-size:13.5px; line-height:1.6;">Observa cómo se distribuye el espacio en el cartel guía y en la diapositiva modelo de abajo:</p>
+<p style="margin-top:0; font-size:13.5px; line-height:1.6;">Observa cómo se distribuye el espacio en el cartel guía de Semana 14 y en la diapositiva modelo de abajo:</p>
 <ul style="font-size:13px; line-height:1.65; margin:6px 0 0 18px; padding:0; color:#334155;">
-<li><strong>Izquierda (60% del ancho):</strong> Encabezado arriba, título grande al centro, frase breve y tarjetas alineadas con fecha, horario, lugar y stand/equipo.</li>
-<li><strong>Derecha (40% del ancho):</strong> Fotografía grande, limpia, sin deformarse (estira solo de las esquinas) y sello de precio o insignia destacada.</li>
+<li><strong>Izquierda (60% del ancho):</strong> Encabezado arriba, título grande al centro, frase breve y tarjetas alineadas con fecha, horario, lugar y stand.</li>
+<li><strong>Derecha (40% del ancho):</strong> Fotografía grande, limpia, sin deformarse (estira solo de las esquinas) y sello de <code>Stand #__</code>.</li>
 <li><strong>Orden visual:</strong> Usa las <strong>líneas guía rojas</strong> de Google Slides para alinear bordes y deja aire libre alrededor de las letras.</li>
 </ul>
 </div>
 </div>
-<img src="./assets/semana14/semana14_hora2_matutino_cartel.svg" alt="Ejemplo Visual de Invitación 16:9 en Google Slides" style="width:100%; height:auto; border-radius:8px; border:1px solid #e2e8f0;">
+<img src="./assets/semana14/semana14_hora2_matutino_cartel.svg" alt="Ejemplo Visual de Invitación Matutino 16:9 en Google Slides" style="width:100%; height:auto; border-radius:8px; border:1px solid #e2e8f0;">
+</div>
+
+<div class="seccion-vespertino">
+<p style="margin-top:0; font-size:13.5px; line-height:1.6;">Observa cómo acomodar la invitación de tu cortometraje <strong>«Raíces que Permanecen»</strong> en una lámina horizontal <code>16:9</code>:</p>
+<ul style="font-size:13px; line-height:1.65; margin:4px 0 12px 18px; padding:0; color:#334155;">
+<li><strong>Izquierda (60% del ancho):</strong> Encabezado CEB 5/4, título del evento/cortometraje, frase de invitación y tarjeta con fecha de entrega (<strong>09 dic</strong>), Muestra PEC (<strong>17 dic</strong>) y duración.</li>
+<li><strong>Derecha (40% del ancho):</strong> Fotograma o foto propia nítida (con recorte redondeado, borde y sombra) más el recuadro de <strong>Equipo # y Grupo</strong>.</li>
+</ul>
+<img src="./assets/semana15/semana15_hora1_vespertino_invitacion.svg" alt="Ejemplo Visual de Invitación Cortometraje Vespertino 16:9 en Google Slides" style="width:100%; height:auto; border-radius:8px; border:1px solid #e2e8f0;">
+</div>
 </div>
 </div>
 
