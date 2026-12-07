@@ -15,7 +15,7 @@
 Esta sesión es para **asegurarte de que no te falte ninguna actividad por calificar** antes del cierre de listas del Tercer Parcial:
 
 1. Abre tu **«Portafolio Digital - Tercer Parcial»** en Google Docs y tu archivo de **Google Slides** (con tu Invitación Digital terminada).
-2. Entra también al botón **«Calificaciones y Firma»** en la barra izquierda de este portal para revisar tu estatus registrado.
+2. Revisa pestaña por pestaña que todo esté completo para cotejarlo directamente en lista con el docente.
 
 ---
 

@@ -1660,39 +1660,6 @@ body.dark-mode .inspira-discreet-link:hover {
 }
 
 /* =========================================
-   BOTÓN CALIFICACIONES Y FIRMA (Sidebar)
-   ========================================= */
-.grades-sidebar-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0.45rem;
-    width: 100%;
-    margin-top: 0.9rem;
-    padding: 0.62rem 0.9rem;
-    background: linear-gradient(135deg, #4f46e5, #7c3aed);
-    color: #ffffff;
-    text-decoration: none;
-    border-radius: 10px;
-    font-family: 'Poppins', sans-serif;
-    font-size: 0.82rem;
-    font-weight: 700;
-    box-shadow: 0 3px 10px rgba(79, 70, 229, 0.28);
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.grades-sidebar-btn:hover {
-    transform: translateY(-1px);
-    box-shadow: 0 5px 14px rgba(79, 70, 229, 0.38);
-}
-
-.grades-sidebar-btn i {
-    width: 16px;
-    height: 16px;
-    flex-shrink: 0;
-}
-
-/* =========================================
    ENCUESTA ESTUDIANTIL VISIBLE (ENCU26)
    ========================================= */
 .survey-sidebar-btn {
