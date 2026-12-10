@@ -122,6 +122,12 @@ Diseña tu invitación horizontal <code>16:9</code> para presentar el cortometra
 </ul>
 <img src="./assets/semana15/semana15_hora1_vespertino_invitacion.svg" alt="Ejemplo Visual de Invitación Cortometraje Vespertino 16:9 en Google Slides" style="width:100%; height:auto; border-radius:8px; border:1px solid #e2e8f0;">
 </div>
+
+<div style="margin-top:16px; padding-top:14px; border-top:1px dashed #cbd5e1;">
+<p style="margin:0 0 8px 0; font-size:13.5px; font-weight:700; color:#1e293b;">🏆 Opción de Cierre por Equipo: Diapositiva «Así Quedó Nuestro Proyecto PEC»</p>
+<p style="margin:0 0 10px 0; font-size:13px; color:#475569; line-height:1.55;">Si ya realizaron su evento o entrega, usa esta distribución (<strong>3 tarjetas a la izquierda</strong>: <em>1. ¿Qué hicimos?</em>, <em>2. Nuestro mayor logro</em>, <em>3. ¿Qué aprendimos?</em> + <strong>foto real con sello a la derecha</strong>):</p>
+<img src="./assets/semana15/diapositiva_cierre_pec.jpg" alt="Ejemplo Visual de Diapositiva Así Quedó Nuestro Proyecto PEC en Google Slides" style="width:100%; height:auto; border-radius:8px; border:1px solid #cbd5e1; box-shadow:0 2px 8px rgba(0,0,0,0.08);">
+</div>
 </div>
 </div>
 
